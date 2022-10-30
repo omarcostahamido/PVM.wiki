@@ -1,5 +1,5 @@
 Welcome to the PVM wiki!
 
-## Basic Usage
+## Prerequisities
 
-How to connect to a Raspberry Pi remotely
+[How to connect to a Raspberry Pi remotely](https://github.com/omarcostahamido/PVM/wiki/How-to-connect-to-a-Raspberry-Pi-remotely)
