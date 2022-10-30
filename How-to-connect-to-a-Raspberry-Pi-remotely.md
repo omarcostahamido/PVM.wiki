@@ -1,6 +1,6 @@
 ## The intuitive way: using VNC
 
-[VNC](https://en.wikipedia.org/wiki/Virtual_Network_Computing) allows you to control the desktop of a remote machine. **RealVNC** is installed on Raspbian by default, and you could checkout the Official website for [detailed steps](https://www.raspberrypi.com/documentation/computers/remote-access.html#vnc). That guide should be enough for you. There are only two things that might be tricky:
+[VNC](https://en.wikipedia.org/wiki/Virtual_Network_Computing) allows you to control the desktop of a remote machine. **RealVNC** is installed on Raspbian by default, and you could checkout the Official website for [detailed steps](https://www.raspberrypi.com/documentation/computers/remote-access.html#vnc). That guide should be enough for you. There are only two things that might be tricky, and we will give some instructions below.
 
 ### Find the IP Address
 
@@ -18,3 +18,7 @@ If you don't know how to open the VNC Server after reading that guide, go to **M
 
 ![image](https://user-images.githubusercontent.com/34592958/198871153-a58f9235-a98f-459d-842a-f1af71e43844.png)
 ![image](https://user-images.githubusercontent.com/34592958/198871194-7d6978b5-6d28-4aad-a7ef-3335da8ecbef.png)
+
+## The command-line way: SSH
+
+Sometimes you would like to use the command-line to run programs. There's also a complete step-by-step guide on the official website, check it out: [Setting up an SSH Server](https://www.raspberrypi.com/documentation/computers/remote-access.html#ssh).
