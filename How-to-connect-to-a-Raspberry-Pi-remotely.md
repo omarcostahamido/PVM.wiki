@@ -1,6 +1,8 @@
+This page will help you connect to a Raspberry Pi from your own laptop. Note that this is about connecting to a Raspberry under the same local network (same WIFI or same router). For instructions on establishing a cloud connection, checkout [RealVNC website](https://help.realvnc.com/hc/en-us/articles/360002249917-VNC-Connect-and-Raspberry-Pi#establishing-a-cloud-connection-0-3) or this entry in [Raspberry Pi Documentation](https://www.raspberrypi.com/documentation/computers/remote-access.html#establishing-a-cloud-connection).
+
 ## The intuitive way: using VNC
 
-[VNC](https://en.wikipedia.org/wiki/Virtual_Network_Computing) allows you to control the desktop of a remote machine. **RealVNC** is installed on Raspbian by default, and you could checkout the Official website for [detailed steps](https://www.raspberrypi.com/documentation/computers/remote-access.html#vnc). That guide should be enough for you. There are only two things that might be tricky, and we will give some instructions below.
+[VNC](https://en.wikipedia.org/wiki/Virtual_Network_Computing) allows you to control the desktop of a remote machine. **RealVNC** is installed on Raspbian by default, and you could checkout the official Raspberry Pi website for [detailed steps](https://www.raspberrypi.com/documentation/computers/remote-access.html#vnc). This guide should be enough for you. There are only two things that might be tricky, and we will give some instructions below.
 
 ### Find the IP Address
 
