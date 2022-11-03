@@ -20,7 +20,7 @@ sudo systemctl enable cpolar
 sudo systemctl start cpolar
 sudo systemctl status cpolar
 
-ssh pi@1.tcp.vip.cpolar.cn -p 20013
+ssh pi@1.tcp.vip.cpolar.cn -p <port number>
 ```
 Please see the detail [here](https://blog.csdn.net/probezy/article/details/118483908).
 ## Step5: Install Git Graph
