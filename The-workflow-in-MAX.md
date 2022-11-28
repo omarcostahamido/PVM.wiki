@@ -1,7 +1,7 @@
 Navigate to the `examples` folder and open the `examples.maxproj` file.
 
 A series of quick examples appear listed on the Max project window.
-![image](https://user-images.githubusercontent.com/37838032/204163844-8bff552b-eecc-4368-8d69-6c4c47883ac3.png)
+![image](https://user-images.githubusercontent.com/37838032/204180836-d34f75af-0ad9-48c8-94fe-c110b3e84bb3.png)
 
 Patch `#00.maxpat` serves as an index of the examples provided.
 
