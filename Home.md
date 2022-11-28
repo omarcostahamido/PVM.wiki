@@ -8,4 +8,6 @@ Welcome to the PVM wiki!
 
 [The Control Interface in MAX](https://github.com/omarcostahamido/PVM/wiki/The-Control-Interface-in-MAX)
 
+[Examples](https://github.com/omarcostahamido/PVM/wiki/Examples)
+
 [The Raspberry Pi OS](https://github.com/omarcostahamido/PVM/wiki/Raspberry-Pi-OS)
