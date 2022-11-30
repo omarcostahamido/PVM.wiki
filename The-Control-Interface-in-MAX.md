@@ -17,4 +17,18 @@ Should you want to control just one of the devices or a sub-selection, feel free
 
 The (proof of concept) resync system, on the top right portion of the patch, includes a toggle that enables a metro object to force the devices to go to position 0. (i.e. start of the clip) every `n` seconds, where `n` is determined by the number box just above.
 
-### {TODO: explain the different values and ranges}
+### `set_position`
+
+This button refers to the relative position, his value range is 0-1, 0 means the beginning of the video, and 1 means the end of the video.
+
+### `set_sposition`
+
+This button refers to the number of seconds at the start of the video, and 1 indicates the position of the video for 1s.
+
+### `set_fposition`
+
+This button refers to the number of frames at the start of the video. 1 indicates the position of 1 frame of the video.
+
+### `set_rate`
+
+This button refers to the speed of video playback, with 1 indicating normal speed and 2 indicating 2x speed.
