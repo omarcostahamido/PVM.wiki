@@ -23,4 +23,4 @@ If you don't know how to open the VNC Server after reading that guide, go to **M
 
 ## The command-line way: SSH
 
-Some people might just prefer to use the command-line to run everything. There is a complete step-by-step guide to set up an SSH connection, on the official website. Check it out: [Setting up an SSH Server](https://www.raspberrypi.com/documentation/computers/remote-access.html#ssh).
+Some people might just prefer to use the command-line to run everything. There is a complete step-by-step guide to set up an SSH connection, on the official website. Check it out: [Setting up an SSH Server](https://www.raspberrypi.com/documentation/computers/remote-access.html#ssh). Then, see also our own wiki guide on setting up SSH access with VS Code: [VS Code ssh to Raspberry Pi](https://github.com/omarcostahamido/PVM/wiki/VS-Code-ssh-to-Raspberry-Pi).
