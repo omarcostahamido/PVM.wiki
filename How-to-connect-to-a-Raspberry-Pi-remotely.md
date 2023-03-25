@@ -6,7 +6,7 @@ This page will help you connect to a Raspberry Pi from your own laptop. Note tha
 
 ### Find the IP Address
 
-If you find it hard to read the output of `ifconfig`, here's a way to get IP address visually. Hover your mouse over the Network icon, and write down the IP address (here it is `192.168.68.101`, without anything after the slash `/`).
+If you find it hard to read the output of `ifconfig`, here's a way to get IP address visually. Hover your mouse over the Network icon, and write down the IP address (here it is `192.168.68.101`, ignore the slash `/` and the numbers after it).
 
 ![image](https://user-images.githubusercontent.com/34592958/198870301-8366e887-3f55-414f-9605-c5cd65ee6e5e.png)
 
@@ -23,4 +23,4 @@ If you don't know how to open the VNC Server after reading that guide, go to **M
 
 ## The command-line way: SSH
 
-Sometimes you would like to use the command-line to run programs. There's also a complete step-by-step guide on the official website, check it out: [Setting up an SSH Server](https://www.raspberrypi.com/documentation/computers/remote-access.html#ssh).
+Some people might just prefer to use the command-line to run everything. There is a complete step-by-step guide to set up an SSH connection, on the official website. Check it out: [Setting up an SSH Server](https://www.raspberrypi.com/documentation/computers/remote-access.html#ssh).
