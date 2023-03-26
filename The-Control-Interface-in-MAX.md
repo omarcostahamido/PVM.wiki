@@ -3,9 +3,9 @@
 Given the objective of making this project available to creative artists, the control interface was created as a Max project. 
 The patch `pvm.maxpat`, that opens automatically when the user launches `pvm.maxproj`, contains several objects and different abstractions that work together to generate, format, and send the control messages to the PVM devices. 
 The `pvm_init` patcher should automatically open and parse the `max-init.txt` file, and configure the multiple `pvm_send` patchers. 
-If some changes were made or reloading is required, simply click the `reset` message box to retrigger this initialization process. 
+If some changes were made or reloading is required, simply click the `reset` message box to retrigger this initialization process. The `pvm_send` patcher is an abstraction that includes all the necessary objects to send the control messages to the remote Raspberry Pi devices. It has two positional arguments that can be changed by sending it messages like `ip X` and `port X` (this is what `pvm_init` does), and it can also be initialized with two equivalent attributes `@ip` and `@port` (see more in the [Examples](https://github.com/omarcostahamido/PVM/wiki/Examples) page).
 
-At this point, the `pvm_control` bpatcher, on the top left portion, should be able to control all devices at the same time. The available controls should be mostly self-explanatory: 
+After all initialization is complete, the `pvm_control` bpatcher, on the top left portion, should be able to control all devices at the same time. The available controls should be mostly self-explanatory: 
 
 1. the toggle at the top left works like a start/pause button; 
 
